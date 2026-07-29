@@ -35,7 +35,7 @@ msgid "Duplicates"
 msgstr "Duplicati"
 
 #: ../src/plugin.py:159
-msgid "Enable creating a terrestrial bouquet based on LCN (logocal channel number) data."
+msgid "Enable creating a terrestrial bouquet based on LCN (logical channel number) data."
 msgstr "Abilita la creazione di un bouquet terrestre basato sui dati LCN (numero di canale logo)."
 
 #: ../src/plugin.py:159
