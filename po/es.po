@@ -165,7 +165,7 @@ msgstr "Actualmente no hay datos LCN almacenados."
 
 #: ../src/plugin.py:126
 msgid ""
-"This plugin depends on LCN data being broadcast by your local tansmitter."
+"This plugin depends on LCN data being broadcast by your local transmitter."
 msgstr ""
 "Este complemento depende de los datos LCN que transmite su emisor local."
 
